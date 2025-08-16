@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6D5FECC92E50414300564F09 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 6D5FECC82E50414300564F09 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6D5FECAD2E503D1400564F09 /* LittlePink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LittlePink.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D5FECC82E50414300564F09 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +50,7 @@
 		6D5FECA42E503D1400564F09 = {
 			isa = PBXGroup;
 			children = (
+				6D5FECC82E50414300564F09 /* .gitignore */,
 				6D5FECAF2E503D1400564F09 /* LittlePink */,
 				6D5FECAE2E503D1400564F09 /* Products */,
 			);
@@ -122,6 +128,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6D5FECC92E50414300564F09 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
